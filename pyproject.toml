@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insect-frass-vision"
+version = "0.1.0"
+description = "Industrial insect/frass segmentation demo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "ultralytics>=8.3,<9",
+  "opencv-python>=4.8,<5",
+  "numpy>=1.24,<3",
+  "PyYAML>=6,<7",
+  "python-snap7>=2.0,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+ifv-extract = "insect_frass_vision.data.extract_frames:main"
+ifv-convert = "insect_frass_vision.data.convert_labelme:main"
+ifv-prepare = "insect_frass_vision.data.prepare_dataset:main"
+ifv-validate = "insect_frass_vision.data.validate_dataset:main"
+ifv-train = "insect_frass_vision.train:main"
+ifv-infer = "insect_frass_vision.infer:main"
+ifv-factory = "insect_frass_vision.factory:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

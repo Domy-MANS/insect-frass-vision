@@ -1,0 +1,10 @@
+# Direct dependency versions verified on Windows with Python 3.12.
+# 已在 Windows/Python 3.12 环境验证的直接依赖版本。
+ultralytics==8.4.118
+opencv-python==4.14.0.94
+numpy==2.5.2
+PyYAML==6.0.3
+python-snap7==2.1.0
+torch==2.13.0
+torchvision==0.28.0
+pytest==8.4.2

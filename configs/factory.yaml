@@ -1,0 +1,25 @@
+# Factory runtime config. Usually only camera and plc.ip need changing.
+# plc.ip is a placeholder: set your real PLC address before deployment.
+# 工厂运行配置。通常只需修改 camera 和 plc.ip。plc.ip 是占位地址，部署前请改成实际地址。
+model: models/best.pt
+camera: auto
+camera_scan: [0, 1, 2, 3, 4]
+confidence: 0.25
+device: cpu
+output: outputs/camera_result.mp4
+initial_save: false
+
+plc:
+  enabled: true
+  ip: 192.0.2.31
+  port: 102
+  db: 11
+  rack: 0
+  slot: 1
+  start: 0
+
+path:
+  class: insect
+  spacing: 24
+  green_clearance: 8
+  block_max_points: 8
