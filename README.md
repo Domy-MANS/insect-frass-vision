@@ -49,6 +49,8 @@ This project is built on [Ultralytics YOLO](https://github.com/ultralytics/ultra
 
 > **About this public release:** `192.0.2.x` addresses in the docs and configuration are placeholders. Replace them with your real site addresses before deployment. Model weights and training data are not included. Provide `models\best.pt` before setup or inference, and `data\raw` before training.
 
+> **Demo footage:** the GIFs in `docs/images` are on-site footage and are not covered by the AGPL-3.0 license. All rights reserved.
+
 The rest of this document is the operating manual for installing, running, and troubleshooting the system on a factory PC.
 
 ## 1. First-time installation
