@@ -23,6 +23,17 @@ flowchart TD
     I --> C
 ```
 
+### 现场动图
+
+<table>
+<tr><th width="50%">1. 虫子聚堆</th><th width="50%">2. 视觉分割与路径</th></tr>
+<tr><td><img src="docs/images/demo-tray.gif" alt="托盘中聚堆的虫子和虫沙" /></td><td><img src="docs/images/demo-vision.gif" alt="红绿分割结果和黄色吸取路径" /></td></tr>
+<tr><th colspan="2">3. PLC 接收到的数值</th></tr>
+<tr><td colspan="2"><img src="docs/images/demo-plc.gif" alt="TIA Portal 中实时变化的 X、Y、置信度和发送序号" /></td></tr>
+</table>
+
+> 2026-08-17 现场录制，当时系统还在使用单点格式。当前的区块格式见第 5 节。
+
 ### 现场联动实拍
 
 以下画面截取自 2026-08-17 的现场联调视频。

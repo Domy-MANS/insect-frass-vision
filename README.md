@@ -23,6 +23,17 @@ flowchart TD
     I --> C
 ```
 
+### Live demo
+
+<table>
+<tr><th width="50%">1. Insects cluster</th><th width="50%">2. Vision and path</th></tr>
+<tr><td><img src="docs/images/demo-tray.gif" alt="Clustered insects and frass in a tray" /></td><td><img src="docs/images/demo-vision.gif" alt="Red and green segmentation with a yellow suction path" /></td></tr>
+<tr><th colspan="2">3. Values received by the PLC</th></tr>
+<tr><td colspan="2"><img src="docs/images/demo-plc.gif" alt="TIA Portal showing live X, Y, confidence and send sequence values in DB11" /></td></tr>
+</table>
+
+> Recorded on site on 2026-08-17 while the system still used the single-point format. Section 5 defines the current block format.
+
 ### On-site integration
 
 These images were captured from on-site integration test videos recorded on 2026-08-17.
