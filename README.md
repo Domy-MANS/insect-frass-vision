@@ -25,6 +25,8 @@ flowchart TD
 
 ### Live demo
 
+Recorded on site on 2026-08-17. In the tray, the pale pieces are clustered insects and the dark material is frass. In the vision view, red is insect, green is frass, and the yellow line is the planned suction path.
+
 <table>
 <tr><th width="50%">1. Insects cluster</th><th width="50%">2. Vision and path</th></tr>
 <tr><td><img src="docs/images/demo-tray.gif" alt="Clustered insects and frass in a tray" /></td><td><img src="docs/images/demo-vision.gif" alt="Red and green segmentation with a yellow suction path" /></td></tr>
@@ -32,22 +34,7 @@ flowchart TD
 <tr><td colspan="2"><img src="docs/images/demo-plc.gif" alt="TIA Portal showing live X, Y, confidence and send sequence values in DB11" /></td></tr>
 </table>
 
-> Recorded on site on 2026-08-17 while the system still used the single-point format. Section 5 defines the current block format.
-
-### On-site integration
-
-These images were captured from on-site integration test videos recorded on 2026-08-17.
-
-| 1. Insects | 2. Vision and path |
-|---|---|
-| ![Clustered insects and frass in a tray](docs/images/01_insects.jpg) | ![Red and green segmentation with a yellow suction path on the computer](docs/images/02_vision_path.jpg) |
-| The pale pieces are clustered insects; the dark material is frass. | Red is insect, green is frass, and the yellow line is the planned suction path. |
-
-**3. Values received by the PLC**
-
-![TIA Portal online monitoring of vision values in DB11](docs/images/03_plc_values.jpg)
-
-| DB11 address | Tag | Value shown | Meaning |
+| DB11 address | Tag | Example value | Meaning |
 |---|---|---:|---|
 | `DBD0` | `视觉.X` (Vision.X) | 509.0 | Target X (pixels) |
 | `DBD4` | `视觉.y` (Vision.y) | 232.0 | Target Y (pixels) |

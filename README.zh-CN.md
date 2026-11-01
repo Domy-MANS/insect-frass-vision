@@ -25,6 +25,8 @@ flowchart TD
 
 ### 现场动图
 
+以下画面录制于 2026-08-17 的现场联调。托盘中浅色颗粒是聚堆的虫子，深色部分是虫沙。视觉画面中红色是虫体，绿色是虫沙，黄线是规划出的吸取路径。
+
 <table>
 <tr><th width="50%">1. 虫子聚堆</th><th width="50%">2. 视觉分割与路径</th></tr>
 <tr><td><img src="docs/images/demo-tray.gif" alt="托盘中聚堆的虫子和虫沙" /></td><td><img src="docs/images/demo-vision.gif" alt="红绿分割结果和黄色吸取路径" /></td></tr>
@@ -32,22 +34,7 @@ flowchart TD
 <tr><td colspan="2"><img src="docs/images/demo-plc.gif" alt="TIA Portal 中实时变化的 X、Y、置信度和发送序号" /></td></tr>
 </table>
 
-> 2026-08-17 现场录制，当时系统还在使用单点格式。当前的区块格式见第 5 节。
-
-### 现场联动实拍
-
-以下画面截取自 2026-08-17 的现场联调视频。
-
-| 1. 虫子 | 2. 视觉识别与路径 |
-|---|---|
-| ![料盘中聚堆的虫子与虫沙](docs/images/01_insects.jpg) | ![电脑上的红绿分割结果和黄色吸取路径](docs/images/02_vision_path.jpg) |
-| 浅色颗粒是聚堆的虫子，深色部分是虫沙。 | 红色是虫体，绿色是虫沙，黄线是规划出的吸取路径。 |
-
-**3. PLC 收到的数值**
-
-![TIA Portal 在线监视 DB11 收到的视觉数值](docs/images/03_plc_values.jpg)
-
-| DB11 地址 | 变量 | 画面中的值 | 含义 |
+| DB11 地址 | 变量 | 示例值 | 含义 |
 |---|---|---:|---|
 | `DBD0` | `视觉.X` | 509.0 | 目标点 X（像素） |
 | `DBD4` | `视觉.y` | 232.0 | 目标点 Y（像素） |
